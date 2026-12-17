@@ -13,14 +13,8 @@ import tkinter as tk
 
 
 
+logo = tk.PhotoImage(file="winter.png")
 
-
-
-
-
-
-
-which_song= int(input("which sone do you want to play?(1,2, or 3)"))
 
 
 
@@ -34,7 +28,7 @@ which_song= int(input("which sone do you want to play?(1,2, or 3)"))
 
 
 
-if which_song==1:
+def music_1():
 
     from PIL import Image
     im =  Image.open("winter.png")
@@ -50,8 +44,7 @@ if which_song==1:
             pygame.time.Clock().tick(10)
         break   
 
-if which_song==2:
-
+def music_2():
     from PIL import Image
     im =  Image.open("sunset.png")
     im.show()    
@@ -65,9 +58,8 @@ if which_song==2:
             while pygame.mixer.music.get_busy():
                 pygame.time.Clock().tick(10)
             break
- 
-    
-if which_song==3:
+
+def music_3():
         from PIL import Image
         im =  Image.open("primal kyogre.png")
         im.show()    
@@ -81,3 +73,27 @@ if which_song==3:
                    while pygame.mixer.music.get_busy():
                        pygame.time.Clock().tick(10)
                    break
+
+
+
+
+
+
+
+
+
+
+
+
+while True:
+    import tkinter as tk
+    window = tk.Tk()
+    window.geometry("300x200")
+    button1 = tk.Button(window, text="chistmas", command= music_1)
+    button1.pack(side="left")
+    button2 = tk.Button(window, text="kanye", command= music_2)
+    button2.pack(side="left")
+    button3 = tk.Button(window, text="w intro", command= music_3)
+    button3.pack(side="left")
+    window.mainloop()
+    break
