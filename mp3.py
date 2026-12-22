@@ -45,6 +45,25 @@ def music_1():
         pygame.time.Clock().tick(10)
         break   
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 def music_2():
     from PIL import Image
     im =  Image.open("sunset.png")
@@ -61,6 +80,42 @@ def music_2():
     while pygame.mixer.music.get_busy():
         pygame.time.Clock().tick(10)
         break
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 def music_3():
         from PIL import Image
@@ -80,6 +135,41 @@ def music_3():
             break
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 def music_4():
         from PIL import Image
         im =  Image.open("hank.png")
@@ -96,6 +186,34 @@ def music_4():
         while pygame.mixer.music.get_busy():
                  pygame.time.Clock().tick(10)
                  break
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
